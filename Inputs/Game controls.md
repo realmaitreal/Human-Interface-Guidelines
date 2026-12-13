@@ -145,7 +145,7 @@ Learn how to adapt your high-end game so it feels at home on Mac, iPad, and iPho
 
 <a href="https://developer.apple.com/videos/play/wwdc2024/10094"><img src="https://devimages-cdn.apple.com/wwdc-services/images/C03E6E6D-A32A-41D0-9E50-C3C6059820AA/51863C09-0E96-4230-91A3-B85E950FBF3D/9205_wide_250x141_2x.jpg" alt="51863c09 0e96 4230 91a3 b85e950fbf3d" width="100%"></a>  
 **[Explore game input in visionOS](https://developer.apple.com/videos/play/wwdc2024/10094)**  
-Discover how to design and implement great input for your game in visionOS. Learn how system gestures let you provide frictionless ways for players to interact with your games. And explore best practices for supporting custom gestures and game controllers.
+Discover how to design and implement great input for your game in visionOS. Learn how system gestures let you provide frictionless ways for players to interact with your games. And explore best practices for supporting custom gestures and game controllers.\n
 
 </td>
 </tr>
